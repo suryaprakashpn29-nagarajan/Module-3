@@ -15,6 +15,7 @@ To write a Python program that filters out and returns all elements from a list 
 
 ## 🧾 Program
 Add code here
+```
 import re
 
 l1 = []
@@ -25,7 +26,9 @@ for i in items:
         l1.append(i)
 
 print(l1)
+```
 ## Output
+```
 ['goal', 'sit']
-
+```
 ## Result
