@@ -16,6 +16,7 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
+```
 def remove(s):
     n = int(input("Enter the index to remove: "))
     a = ""
@@ -26,8 +27,11 @@ def remove(s):
 
 s = input("Enter a string: ")
 print("New string:", remove(s))
+```
 ## Output
+```
 Enter a string: Computer
 Enter the index to remove: 3
 New string: Comuter
+```
 ## Result
